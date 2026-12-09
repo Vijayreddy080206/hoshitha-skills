@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+@theme {
+  --color-zari: #d8ad5a;
+  --color-zari-light: #f3d89a;
+  --color-zari-deep: #9c6f24;
+  --color-ivory: #f6efe2;
+  --color-sandal: #eadcc2;
+  --color-ink: #120b07;
+  --color-maroon: #5a0f1c;
+  --color-kumkum: #a3142a;
+  --color-emerald: #0b3d2c;
+  --color-peacock: #0f4c5c;
+  --color-turmeric: #e0a526;
+  --color-terracotta: #a8492a;
+  --color-indigo-night: #0d1030;
+  --color-stone: #7b6a58;
+
+  --font-display: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+  --font-caps: var(--font-marcellus), "Marcellus", serif;
+  --font-sans: var(--font-manrope), system-ui, sans-serif;
+
+  --ease-silk: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  background: var(--color-ink);
+}
+
+body {
+  background: var(--color-ink);
+  color: var(--color-ivory);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+html[data-lang="ta"] body { font-family: var(--font-tamil), var(--font-sans); }
+html[data-lang="te"] body { font-family: var(--font-telugu), var(--font-sans); }
+html[data-lang="kn"] body { font-family: var(--font-kannada), var(--font-sans); }
+html[data-lang="ml"] body { font-family: var(--font-malayalam), var(--font-sans); }
+html[data-lang="hi"] body { font-family: var(--font-devanagari), var(--font-sans); }
+
+.font-display { font-family: var(--font-display); }
+.font-display-caps { font-family: var(--font-caps); }
+
+/* Lenis */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+/* while the opening silk is up, nothing scrolls */
+html.hb-locked, html.hb-locked body { overflow: hidden; }
+
+/* custom cursor only on fine pointers */
+@media (pointer: fine) {
+  html.hb-cursor, html.hb-cursor * { cursor: none !important; }
+}
+
+::selection { background: var(--color-zari); color: var(--color-ink); }
+
+/* gold zari text */
+.text-zari-shine {
+  background: linear-gradient(100deg, #9c6f24 0%, #f3d89a 22%, #d8ad5a 40%, #fff3cf 52%, #b9832e 70%, #f3d89a 100%);
+  background-size: 220% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: zari-sheen 7s linear infinite;
+}
+@keyframes zari-sheen { to { background-position: -220% 0; } }
+
+/* temple border band (classic Kanchi "temple" teeth) */
+.temple-border {
+  --c1: var(--color-zari);
+  --c2: transparent;
+  height: 28px;
+  background:
+    linear-gradient(var(--c1), var(--c1)) top / 100% 2px no-repeat,
+    linear-gradient(var(--c1), var(--c1)) bottom / 100% 2px no-repeat,
+    conic-gradient(from 135deg at 50% 0, var(--c1) 90deg, var(--c2) 0) 0 6px / 22px 16px repeat-x;
+}
+
+.grain::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.08;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)' opacity='0.9'/></svg>");
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
+}
+
+html.hb-skip-opening .hb-opening { display: none; }
+
+@keyframes hb-progress { from { width: 0; } to { width: 100%; } }
+
+@keyframes hb-sway { 0%, 100% { transform: rotate(-3deg); } 50% { transform: rotate(3deg); } }
+@keyframes hb-fall {
+  0% { transform: translate3d(0, -10vh, 0) rotate(0deg); opacity: 0; }
+  10% { opacity: 1; }
+  100% { transform: translate3d(var(--dx, 0px), 110vh, 0) rotate(var(--rot, 540deg)); opacity: 0.9; }
+}
+@keyframes fadeUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+
+/* temple-niche arch for plain images (the WebGL frame draws its own) */
+.arch-mask { border-radius: 50% 50% 0 0 / 34% 34% 0 0; }
+
+
+/* header over ivory sections: the gold deepens so it still reads */
+.hdr-light .text-zari, .hdr-light .text-zari\/80 { color: var(--color-zari-deep); }
+.hdr-light .bg-zari { background-color: var(--color-maroon); color: var(--color-ivory); }

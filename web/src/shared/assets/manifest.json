@@ -1,0 +1,456 @@
+{
+  "L1": {
+    "kind": "logo",
+    "src": "/media/royal/L1-logo-master.png?v=fymng2",
+    "w": 1514,
+    "h": 1530,
+    "from": "4311862:1796770048590",
+    "wordmark": {
+      "src": "/media/royal/L1-logo-master-wordmark.png?v=fymnqf",
+      "w": 1496,
+      "h": 336
+    }
+  },
+  "L2": {
+    "kind": "logo",
+    "src": "/media/royal/L2-crest.png?v=fymonn",
+    "w": 1396,
+    "h": 1148,
+    "from": "5570598:1796770148952"
+  },
+  "L3": {
+    "kind": "image",
+    "src": "/media/royal/L3-logo-ivory.webp?v=fymp67",
+    "w": 1800,
+    "h": 1652,
+    "from": "5472543:1796770269517"
+  },
+  "O1": {
+    "kind": "image",
+    "src": "/media/royal/O1-silk-plain.webp?v=fympv2",
+    "w": 2400,
+    "h": 1426,
+    "from": "11306526:1796770411500"
+  },
+  "O2": {
+    "kind": "image",
+    "src": "/media/royal/O2-silk-embroidered.webp?v=fymqmo",
+    "w": 2400,
+    "h": 1426,
+    "from": "12315539:1796770504862"
+  },
+  "O3": {
+    "kind": "video",
+    "src": "/media/royal/O3-embroidery.mp4?v=fymw26",
+    "poster": "/media/royal/O3-embroidery.jpg?v=fymw7t",
+    "w": 1920,
+    "h": 1080,
+    "duration": 7.916667,
+    "from": "10305280:1796772521641"
+  },
+  "O4": {
+    "kind": "video",
+    "src": "/media/royal/O4-silk-loop.mp4?v=fyz01i",
+    "poster": "/media/royal/O4-silk-loop.jpg?v=fyz0cb",
+    "w": 1920,
+    "h": 1080,
+    "duration": 6.791667,
+    "from": "15102289:1796807877133"
+  },
+  "H1": {
+    "kind": "video",
+    "src": "/media/royal/H1-durbar-hall.mp4?v=fyncmo",
+    "poster": "/media/royal/H1-durbar-hall.jpg?v=fyncsd",
+    "w": 1920,
+    "h": 1080,
+    "duration": 7.916667,
+    "from": "6786505:1796808167481"
+  },
+  "H2": {
+    "kind": "video",
+    "src": "/media/royal/H2-pallu.mp4?v=fynjfp",
+    "poster": "/media/royal/H2-pallu.jpg?v=fynjlb",
+    "w": 1920,
+    "h": 1080,
+    "duration": 7.916667,
+    "from": "7531644:1796808304191"
+  },
+  "H3": {
+    "kind": "video",
+    "src": "/media/royal/H3-fort-golden-hour.mp4?v=fynr5f",
+    "poster": "/media/royal/H3-fort-golden-hour.jpg?v=fynrdw",
+    "w": 1920,
+    "h": 1080,
+    "duration": 7.916667,
+    "from": "8374302:1796808392377"
+  },
+  "H4": {
+    "kind": "video",
+    "src": "/media/royal/H4-mirror-palace.mp4?v=fynzk3",
+    "poster": "/media/royal/H4-mirror-palace.jpg?v=fynzq9",
+    "w": 1920,
+    "h": 1080,
+    "duration": 7.916667,
+    "from": "8065975:1796808787195"
+  },
+  "S1": {
+    "kind": "image",
+    "src": "/media/royal/S1-queen-cocoon.webp?v=fyo0f1",
+    "w": 1446,
+    "h": 1800,
+    "from": "9468751:1796808845601"
+  },
+  "S2": {
+    "kind": "image",
+    "src": "/media/royal/S2-golden-thread.webp?v=fyo10g",
+    "w": 1800,
+    "h": 1446,
+    "from": "8246754:1796808898580"
+  },
+  "S3": {
+    "kind": "image",
+    "src": "/media/royal/S3-silk-caravan.webp?v=fyo1lr",
+    "w": 1800,
+    "h": 1070,
+    "from": "9015970:1796809016470"
+  },
+  "S4": {
+    "kind": "image",
+    "src": "/media/royal/S4-durbar-gift.webp?v=fyo299",
+    "w": 1446,
+    "h": 1800,
+    "from": "9440596:1796809041450"
+  },
+  "S5": {
+    "kind": "image",
+    "src": "/media/royal/S5-ceiling-medallion.webp?v=fyo2w6",
+    "w": 1712,
+    "h": 1712,
+    "from": "11499708:1796809137446"
+  },
+  "S6": {
+    "kind": "image",
+    "src": "/media/royal/S6-palace-loom.webp?v=fyo3l0",
+    "w": 1446,
+    "h": 1800,
+    "from": "10386907:1796809239701"
+  },
+  "S7": {
+    "kind": "image",
+    "src": "/media/royal/S7-zari-hands.webp?v=fyo489",
+    "w": 1446,
+    "h": 1800,
+    "from": "8396534:1796809280739"
+  },
+  "S8": {
+    "kind": "image",
+    "src": "/media/royal/S8-maharani.webp?v=fyo4vz",
+    "w": 1800,
+    "h": 1446,
+    "from": "9223872:1796809328490"
+  },
+  "S9": {
+    "kind": "image",
+    "src": "/media/royal/S9-mother-daughter.webp?v=fyo5p3",
+    "w": 1446,
+    "h": 1800,
+    "from": "9516074:1796809351799"
+  },
+  "S10": {
+    "kind": "image",
+    "src": "/media/royal/S10-treasure-chest.webp?v=fyo6fz",
+    "w": 1800,
+    "h": 1652,
+    "from": "8994821:1796809403950"
+  },
+  "S11": {
+    "kind": "image",
+    "src": "/media/royal/S11-today-corridor.webp?v=fyo76n",
+    "w": 1800,
+    "h": 1446,
+    "from": "9132175:1796809480882"
+  },
+  "S12": {
+    "kind": "image",
+    "src": "/media/royal/S12-hoshitha-box.webp?v=fyo7wp",
+    "w": 1446,
+    "h": 1800,
+    "from": "8025113:1796809669540"
+  },
+  "S13": {
+    "kind": "image",
+    "src": "/media/royal/S13-fort-steps.webp?v=fyo8o0",
+    "w": 1446,
+    "h": 1800,
+    "from": "9731283:1796809714685"
+  },
+  "C1": {
+    "kind": "cutout",
+    "src": "/media/royal/C1-silk-moth.png?v=fyo9x9",
+    "w": 1316,
+    "h": 670,
+    "from": "5130909:1796808921209"
+  },
+  "C2": {
+    "kind": "cutout",
+    "src": "/media/royal/C2-peacock.png?v=fyob8l",
+    "w": 1350,
+    "h": 1352,
+    "from": "5643038:1796809200141"
+  },
+  "C3": {
+    "kind": "cutout",
+    "src": "/media/royal/C3-parrot.png?v=fyocfj",
+    "w": 1278,
+    "h": 1318,
+    "from": "4974276:1796809429240"
+  },
+  "V1": {
+    "kind": "video",
+    "src": "/media/royal/V1-silk-edit.mp4?v=fzyyjm",
+    "poster": "/media/royal/V1-silk-edit.jpg?v=fzyypf",
+    "w": 1080,
+    "h": 1920,
+    "duration": 6.791667,
+    "from": "11032788:1796810517017"
+  },
+  "V2": {
+    "kind": "video",
+    "src": "/media/royal/V2-lehenga-edit.mp4?v=fzz42k",
+    "poster": "/media/royal/V2-lehenga-edit.jpg?v=fzz479",
+    "w": 1080,
+    "h": 1920,
+    "duration": 6.791667,
+    "from": "7082110:1796810582353"
+  },
+  "P1": {
+    "kind": "image",
+    "src": "/media/royal/P1-rajmahal-emerald.webp?v=g00l3x",
+    "w": 1440,
+    "h": 1800,
+    "from": "8716992:1796810692890"
+  },
+  "P2": {
+    "kind": "image",
+    "src": "/media/royal/P2-durbar-ruby.webp?v=g00m65",
+    "w": 1440,
+    "h": 1800,
+    "from": "7731795:1796811130558"
+  },
+  "P3": {
+    "kind": "image",
+    "src": "/media/royal/P3-maharani-gold.webp?v=g00nak",
+    "w": 1440,
+    "h": 1800,
+    "from": "8952533:1796811212088"
+  },
+  "P4": {
+    "kind": "image",
+    "src": "/media/royal/P4-royal-neelam.webp?v=g00ohh",
+    "w": 1440,
+    "h": 1800,
+    "from": "7224068:1796811271579"
+  },
+  "P5": {
+    "kind": "image",
+    "src": "/media/royal/P5-rani-pink-durbar.webp?v=g00pra",
+    "w": 1440,
+    "h": 1800,
+    "from": "8207657:1796811291309"
+  },
+  "P6": {
+    "kind": "image",
+    "src": "/media/royal/P6-ivory-palace.webp?v=g00qr4",
+    "w": 1440,
+    "h": 1800,
+    "from": "7594091:1796811322187"
+  },
+  "P7": {
+    "kind": "image",
+    "src": "/media/royal/P7-sheesh-mahal-maroon.webp?v=g00rom",
+    "w": 1440,
+    "h": 1800,
+    "from": "8678157:1796811376434"
+  },
+  "P8": {
+    "kind": "image",
+    "src": "/media/royal/P8-gulabi-bagh-blush.webp?v=g00sld",
+    "w": 1440,
+    "h": 1800,
+    "from": "7557302:1796811408134"
+  },
+  "P9": {
+    "kind": "image",
+    "src": "/media/royal/P9-jharokha-emerald.webp?v=g00tki",
+    "w": 1440,
+    "h": 1800,
+    "from": "7885253:1796811448735"
+  },
+  "P10": {
+    "kind": "image",
+    "src": "/media/royal/P10-kesar-darwaza.webp?v=g00up3",
+    "w": 1440,
+    "h": 1800,
+    "from": "8154634:1796811475848"
+  },
+  "P11": {
+    "kind": "image",
+    "src": "/media/royal/P11-chandni-ivory.webp?v=g00vus",
+    "w": 1440,
+    "h": 1800,
+    "from": "7903712:1796811508171"
+  },
+  "P12": {
+    "kind": "image",
+    "src": "/media/royal/P12-raat-rani-navy.webp?v=g00x00",
+    "w": 1440,
+    "h": 1800,
+    "from": "7896457:1796811531598"
+  },
+  "P13": {
+    "kind": "image",
+    "src": "/media/royal/P13-morning-mangalagiri.webp?v=g00xxj",
+    "w": 1440,
+    "h": 1800,
+    "from": "7388579:1796811565529"
+  },
+  "P14": {
+    "kind": "image",
+    "src": "/media/royal/P14-indigo-kattam.webp?v=g00yu1",
+    "w": 1440,
+    "h": 1800,
+    "from": "8758430:1796811604644"
+  },
+  "P15": {
+    "kind": "image",
+    "src": "/media/royal/P15-kesari-cotton.webp?v=g00zpf",
+    "w": 1440,
+    "h": 1800,
+    "from": "7316999:1796811637948"
+  },
+  "P16": {
+    "kind": "image",
+    "src": "/media/royal/P16-pista-chanderi.webp?v=g010lq",
+    "w": 1440,
+    "h": 1800,
+    "from": "7889021:1796811693329"
+  },
+  "B1": {
+    "kind": "image",
+    "src": "/media/royal/B1-story-sky.webp?v=g1w3jj",
+    "w": 2400,
+    "h": 1426,
+    "from": "8035183:1796815020046"
+  },
+  "K0": {
+    "kind": "video",
+    "src": "/media/royal/K0-resting.mp4?v=g1w9tt",
+    "poster": "/media/royal/K0-resting.jpg?v=g1w9zl",
+    "w": 1920,
+    "h": 1080,
+    "duration": 6.791667,
+    "from": "6521936:1796814975806"
+  },
+  "K1": {
+    "kind": "video",
+    "src": "/media/royal/K1-silk.mp4?v=g1wfun",
+    "poster": "/media/royal/K1-silk.jpg?v=g1wfzk",
+    "w": 1920,
+    "h": 1080,
+    "duration": 6.791667,
+    "from": "7507077:1796814973966"
+  },
+  "K2": {
+    "kind": "video",
+    "src": "/media/royal/K2-daily-wear.mp4?v=g1wp2p",
+    "poster": "/media/royal/K2-daily-wear.jpg?v=g1wpan",
+    "w": 1920,
+    "h": 1080,
+    "duration": 6.791667,
+    "from": "10628227:1796815249454"
+  },
+  "K3": {
+    "kind": "video",
+    "src": "/media/royal/K3-lehenga.mp4?v=g1x0wi",
+    "poster": "/media/royal/K3-lehenga.jpg?v=g1x12y",
+    "w": 1920,
+    "h": 1080,
+    "duration": 6.791667,
+    "from": "11430254:1796815225202"
+  },
+  "M1": {
+    "kind": "image",
+    "src": "/media/royal/M1-balcony-sunrise.webp?v=g1x1tt",
+    "w": 1446,
+    "h": 1800,
+    "from": "9061977:1796815403515"
+  },
+  "M2": {
+    "kind": "image",
+    "src": "/media/royal/M2-friends-staircase.webp?v=g1x2jq",
+    "w": 1446,
+    "h": 1800,
+    "from": "9276751:1796815532362"
+  },
+  "M3": {
+    "kind": "image",
+    "src": "/media/royal/M3-silks-chaise.webp?v=g1x3a3",
+    "w": 1446,
+    "h": 1800,
+    "from": "8784845:1796815580434"
+  },
+  "M4": {
+    "kind": "image",
+    "src": "/media/royal/M4-mirror-twirl.webp?v=g1x405",
+    "w": 1446,
+    "h": 1800,
+    "from": "9843147:1796815613189"
+  },
+  "M5": {
+    "kind": "image",
+    "src": "/media/royal/M5-mother-daughter.webp?v=g1x4uj",
+    "w": 1446,
+    "h": 1800,
+    "from": "10111920:1796815648680"
+  },
+  "M6": {
+    "kind": "image",
+    "src": "/media/royal/M6-morning-tea.webp?v=g1x5qf",
+    "w": 1446,
+    "h": 1800,
+    "from": "9683724:1796815687178"
+  },
+  "M7": {
+    "kind": "image",
+    "src": "/media/royal/M7-bride-fort-arch.webp?v=g1x6lh",
+    "w": 1446,
+    "h": 1800,
+    "from": "9706598:1796815715499"
+  },
+  "M8": {
+    "kind": "image",
+    "src": "/media/royal/M8-hands-border.webp?v=g1x7gc",
+    "w": 1446,
+    "h": 1800,
+    "from": "9482835:1796815757492"
+  },
+  "M9": {
+    "kind": "image",
+    "src": "/media/royal/M9-garden-courtyard.webp?v=g1x89t",
+    "w": 1446,
+    "h": 1800,
+    "from": "8830063:1796815805584"
+  },
+  "M10": {
+    "kind": "image",
+    "src": "/media/royal/M10-corridor-walk.webp?v=g1x947",
+    "w": 1446,
+    "h": 1800,
+    "from": "9475831:1796815848649"
+  },
+  "A1": {
+    "kind": "audio",
+    "src": "/media/royal/A1-music-royal.mp3?v=g1xbhn",
+    "from": "4319227:1796815991142"
+  }
+}

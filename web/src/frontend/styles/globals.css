@@ -1,0 +1,212 @@
+@import "tailwindcss";
+
+/* ───────────────────────── Hoshitha · royal ─────────────────────────
+   Dark royal (noir, emerald, antique gold) for the cinematic chapters,
+   warm ivory and pearl for the pages where pieces are chosen. */
+@theme {
+  --color-noir: #0b0907;
+  --color-noir-2: #14100c;
+  --color-emerald: #0c3b2c;
+  --color-emerald-deep: #06231a;
+  --color-gold: #c9a45c;
+  --color-gold-light: #e9d5a3;
+  --color-gold-deep: #9a7a3c;
+  --color-ivory: #f6f1e7;
+  --color-pearl: #fbf8f2;
+  --color-mist: #ecebe7;
+  --color-ink: #17120e;
+  --color-maroon: #4a0e1c;
+  --color-ruby: #8c1c2b;
+  --color-stone: #8a7f72;
+
+  /* Latin first; an Indian script falls through to its Anek face (--font-indic, set per language below) */
+  --font-royal: var(--font-bodoni), "Bodoni Moda", var(--font-indic, "Didot"), Georgia, serif;
+  --font-serif: var(--font-garamond), "EB Garamond", var(--font-indic, Garamond), Georgia, serif;
+  --font-sans: var(--font-jost), "Jost", var(--font-indic, system-ui), system-ui, sans-serif;
+
+  --ease-silk: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-royal: cubic-bezier(0.76, 0, 0.24, 1);
+}
+
+:root {
+  color-scheme: dark;
+}
+/* form controls on the ivory pages are drawn light */
+[data-tone="light"] { color-scheme: light; }
+
+html {
+  background: var(--color-noir);
+}
+
+body {
+  background: var(--color-noir);
+  color: var(--color-ivory);
+  font-family: var(--font-sans);
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+  text-rendering: optimizeLegibility;
+}
+
+/* each language's script in its Anek face — headlines, reading text and labels alike */
+html[data-lang="ta"] { --font-indic: var(--font-tamil); }
+html[data-lang="te"] { --font-indic: var(--font-telugu); }
+html[data-lang="kn"] { --font-indic: var(--font-kannada); }
+html[data-lang="ml"] { --font-indic: var(--font-malayalam); }
+html[data-lang="hi"] { --font-indic: var(--font-devanagari); }
+
+/*
+ * Indian scripts carry marks above and below the letters: they need room between lines and
+ * no wide letter-spacing (which pulls the marks away from their letters). The site's spaced
+ * capitals are a Latin idea, so in these languages the spacing relaxes.
+ */
+html:is([data-lang="ta"], [data-lang="te"], [data-lang="kn"], [data-lang="ml"], [data-lang="hi"]) {
+  & body { line-height: 1.6; }
+  & [class*="tracking-"] { letter-spacing: 0.01em; }
+  & :is(h1, h2, h3, h4) { line-height: 1.3; }
+}
+
+.font-royal { font-family: var(--font-royal); font-optical-sizing: auto; }
+/* EB Garamond starts at 400 — a "light" serif would only be a fake */
+.font-serif { font-family: var(--font-serif); font-synthesis-weight: none; }
+
+/* Lenis */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+/* while the opening silk is up, the page itself does not move */
+html.hb-locked, html.hb-locked body { overflow: hidden; }
+html.hb-skip-opening .hb-opening { display: none; }
+
+::selection { background: var(--color-gold); color: var(--color-noir); }
+
+/* antique-gold lettering */
+.text-gold-foil {
+  background: linear-gradient(100deg, #8a6a30 0%, #e9d5a3 24%, #c9a45c 42%, #fff1cf 52%, #b08a45 68%, #e9d5a3 100%);
+  background-size: 230% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: hb-foil 9s linear infinite;
+}
+@keyframes hb-foil { to { background-position: -230% 0; } }
+/*
+ * The rooms of the palace. Each collection lives in a room of its own colour, hung with a
+ * faint gold jaali — interlocking ogee arches with a bead at every crossing, like a carved
+ * stone screen or a woven damask. A soft light falls from above; the corners stay in shadow.
+ */
+.hb-room {
+  --jaali: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'><g fill='none' stroke='%23c9a45c' stroke-opacity='0.13' stroke-width='0.7'><path d='M36 0C25 13 25 23 36 36S47 59 36 72'/><path d='M36 0C47 13 47 23 36 36S25 59 36 72'/><path d='M0 36C13 25 23 25 36 36S59 47 72 36'/><path d='M0 36C13 47 23 47 36 36S59 25 72 36'/></g><g fill='%23c9a45c' fill-opacity='0.2'><circle cx='36' cy='36' r='1.5'/><circle cx='0' cy='0' r='1.1'/><circle cx='72' cy='0' r='1.1'/><circle cx='0' cy='72' r='1.1'/><circle cx='72' cy='72' r='1.1'/></g></svg>");
+  background-color: var(--room-a);
+  background-image:
+    radial-gradient(ellipse 70% 820px at 50% 0%, var(--room-b), transparent 75%),
+    linear-gradient(90deg, rgba(0, 0, 0, 0.32), transparent 18%, transparent 82%, rgba(0, 0, 0, 0.32)),
+    var(--jaali);
+  background-size: 100% 100%, 100% 100%, 72px 72px;
+  background-repeat: no-repeat, no-repeat, repeat;
+  color: var(--color-ivory);
+}
+.hb-room-emerald { --room-a: #041a13; --room-b: #0e4a35; }
+.hb-room-maroon { --room-a: #1e050b; --room-b: #5a1426; }
+.hb-room-indigo { --room-a: #0a1222; --room-b: #22365a; }
+.hb-room-umber { --room-a: #110c08; --room-b: #3a2a19; }
+
+/* ivory palace paper: the same jaali, pressed faintly into warm card */
+.hb-paper {
+  background-color: #f3ecdf;
+  background-image:
+    radial-gradient(ellipse 70% 700px at 50% 0%, #fbf7ef, transparent 75%),
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'><g fill='none' stroke='%239a7a3c' stroke-opacity='0.14' stroke-width='0.7'><path d='M36 0C25 13 25 23 36 36S47 59 36 72'/><path d='M36 0C47 13 47 23 36 36S25 59 36 72'/><path d='M0 36C13 25 23 25 36 36S59 47 72 36'/><path d='M0 36C13 47 23 47 36 36S59 25 72 36'/></g><g fill='%239a7a3c' fill-opacity='0.22'><circle cx='36' cy='36' r='1.5'/></g></svg>");
+  background-size: 100% 100%, 72px 72px;
+  background-repeat: no-repeat, repeat;
+}
+
+/* the same burnished gold, as a fill for masked artwork (logo, crest) */
+.hb-foil-fill {
+  background: linear-gradient(100deg, #9a7a3c 0%, #e9d5a3 22%, #c9a45c 40%, #fff3d6 50%, #b8924c 62%, #dcc189 82%, #a8853f 100%);
+  background-size: 260% 100%;
+  animation: hb-foil 11s linear infinite;
+}
+
+/* an underline that draws itself */
+.hb-link {
+  background: linear-gradient(currentColor, currentColor) 0 100% / 100% 1px no-repeat;
+  transition: background-size 0.6s var(--ease-silk);
+  padding-bottom: 2px;
+}
+.hb-link:hover { background-size: 0% 1px; background-position: 100% 100%; }
+.hb-link-in {
+  background: linear-gradient(currentColor, currentColor) 0 100% / 0% 1px no-repeat;
+  transition: background-size 0.6s var(--ease-silk);
+  padding-bottom: 2px;
+}
+.hb-link-in:hover, .group:hover .hb-link-in { background-size: 100% 1px; }
+
+/* oval outline button, in the spirit of an engraved cartouche */
+.hb-oval {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.95em 2.6em;
+  border-radius: 50%;
+  border: 1px solid currentColor;
+  font-family: var(--font-royal);
+  font-size: 0.78rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: color 0.5s var(--ease-silk), background-color 0.5s var(--ease-silk), transform 0.5s var(--ease-silk);
+}
+.hb-oval::after {
+  content: "";
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+  border: 1px solid currentColor;
+  opacity: 0;
+  transform: scale(0.92);
+  transition: opacity 0.6s var(--ease-silk), transform 0.6s var(--ease-silk);
+}
+.hb-oval:hover::after { opacity: 0.35; transform: scale(1); }
+
+/* film grain */
+.hb-grain::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.07;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)' opacity='0.9'/></svg>");
+}
+
+/* placeholder sheen */
+.hb-sheen {
+  background: linear-gradient(115deg, transparent 35%, rgba(255, 240, 200, 0.06) 50%, transparent 65%);
+  background-size: 260% 100%;
+  animation: hb-sheen 6s ease-in-out infinite;
+}
+@keyframes hb-sheen { 0% { background-position: 130% 0; } 100% { background-position: -130% 0; } }
+
+@keyframes hb-float {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(-2deg); }
+  50% { transform: translate3d(0, -14px, 0) rotate(2deg); }
+}
+@keyframes hb-spin { to { transform: rotate(360deg); } }
+@keyframes hb-bars { 0%, 100% { transform: scaleY(0.3); } 50% { transform: scaleY(1); } }
+@keyframes hb-fall {
+  0% { transform: translate3d(0, -10vh, 0) rotate(0deg); opacity: 0; }
+  10% { opacity: 1; }
+  100% { transform: translate3d(var(--dx, 0px), 110vh, 0) rotate(var(--rot, 540deg)); opacity: 0.9; }
+}
+@keyframes fadeUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+@keyframes hb-fade-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes hb-progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes hb-hint { 0%, 100% { transform: translateY(0); opacity: 0.5; } 50% { transform: translateY(8px); opacity: 1; } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
+}
