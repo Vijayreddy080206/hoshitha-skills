@@ -61,7 +61,7 @@ function LanguageSwitch({ light }: { light: boolean }) {
         className={`absolute right-0 top-full mt-3 w-52 origin-top-right border p-2 shadow-2xl transition-all duration-300 ${light ? "border-ink/10 bg-pearl text-ink" : "border-gold/25 bg-noir/95 text-ivory backdrop-blur-xl"} ${open ? "scale-100 opacity-100" : "pointer-events-none scale-95 opacity-0"}`}
         role="menu"
       >
-        <p className="px-3 pb-2 pt-1 text-[0.58rem] uppercase tracking-[0.35em] opacity-50">{t("lang.label")}</p>
+        <p className="px-3 pb-2 pt-1 text-[0.6rem] uppercase tracking-[0.35em] opacity-50">{t("lang.label")}</p>
         {LANGS.map((l) => (
           <button
             key={l.code}
@@ -74,7 +74,7 @@ function LanguageSwitch({ light }: { light: boolean }) {
             className={`flex w-full items-center justify-between px-3 py-2 text-left text-sm transition hover:bg-gold/10 ${l.code === lang ? "text-gold" : ""}`}
           >
             <span>{l.native}</span>
-            <span className="text-[0.58rem] uppercase tracking-widest opacity-45">{l.label}</span>
+            <span className="text-[0.6rem] uppercase tracking-widest opacity-45">{l.label}</span>
           </button>
         ))}
       </div>

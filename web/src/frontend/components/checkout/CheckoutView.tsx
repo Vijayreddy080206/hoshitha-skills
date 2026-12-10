@@ -151,7 +151,7 @@ export default function CheckoutView() {
                     <div className="mt-8 grid gap-4 md:grid-cols-2" role="radiogroup" aria-label="Delivery address">
                       {book.addresses.map((a) => (
                         <Choice key={a.id} on={addressId === a.id} onClick={() => setAddressId(a.id)}>
-                          <p className="text-[0.58rem] uppercase tracking-[0.3em] text-gold-light">{a.label}</p>
+                          <p className="text-[0.6rem] uppercase tracking-[0.3em] text-gold-light">{a.label}</p>
                           <p className="font-serif mt-2 text-lg text-ivory">{a.fullName}</p>
                           <p className="mt-1 text-[0.82rem] leading-relaxed text-ivory/60">
                             {a.line1}
@@ -285,7 +285,7 @@ function Step({ n, title, optional }: { n: string; title: string; optional?: boo
     <h2 className="flex items-baseline gap-4 border-b border-ivory/10 pb-4">
       <span className="font-serif text-base italic text-gold">{n}</span>
       <span className="font-serif text-2xl text-ivory md:text-3xl">{title}</span>
-      {optional && <span className="text-[0.58rem] uppercase tracking-[0.3em] text-ivory/40">optional</span>}
+      {optional && <span className="text-[0.6rem] uppercase tracking-[0.3em] text-ivory/40">optional</span>}
     </h2>
   );
 }

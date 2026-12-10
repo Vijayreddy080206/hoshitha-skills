@@ -180,7 +180,7 @@ export default function RoyalFilm() {
         <div className="rf-fade flex items-center gap-4 opacity-0 md:gap-5">
           <Crest className="h-12 md:h-[4.4rem]" foil />
           <span className="h-px w-8 bg-gold/50 md:w-12" />
-          <p className="text-[0.58rem] uppercase tracking-[0.38em] text-gold-light/90 md:text-[0.66rem] md:tracking-[0.45em]">{t("hero.eyebrow")}</p>
+          <p className="text-[0.6rem] uppercase tracking-[0.38em] text-gold-light/90 md:text-[0.66rem] md:tracking-[0.45em]">{t("hero.eyebrow")}</p>
         </div>
         <h1 className="font-royal mt-5 text-[clamp(2.7rem,6.6vw,7.4rem)] font-normal uppercase italic leading-[0.9] tracking-[-0.01em] text-ivory md:mt-7">
           <span className="block overflow-hidden pb-[0.06em]">

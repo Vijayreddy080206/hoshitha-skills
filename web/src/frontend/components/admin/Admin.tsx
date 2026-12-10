@@ -139,7 +139,7 @@ function QuickSteps({ o, onMoved }: { o: OrderRow; onMoved: (to: OrderStatus) =>
             key={s}
             disabled={!!busy}
             onClick={() => move(s)}
-            className={`whitespace-nowrap border px-3 py-1.5 text-[0.58rem] uppercase tracking-[0.2em] transition-colors disabled:opacity-50 ${quiet ? "border-ivory/15 text-ivory/50 hover:border-[#f2a7ae]/60 hover:text-[#f2a7ae]" : "border-gold-light/70 bg-gold-light/10 text-gold-light hover:bg-gold-light hover:text-noir"}`}
+            className={`whitespace-nowrap border px-3 py-1.5 text-[0.6rem] uppercase tracking-[0.2em] transition-colors disabled:opacity-50 ${quiet ? "border-ivory/15 text-ivory/50 hover:border-[#f2a7ae]/60 hover:text-[#f2a7ae]" : "border-gold-light/70 bg-gold-light/10 text-gold-light hover:bg-gold-light hover:text-noir"}`}
           >
             {busy === s ? "…" : ACTION[s]}
           </button>
@@ -176,7 +176,7 @@ export function OrdersAdmin({ initialStatus }: { initialStatus?: string }) {
         <Field label="Search" placeholder="Order number, name or phone" value={q} onChange={(e) => (setQ(e.target.value), setPage(0))} className="md:w-80" />
         <div className="flex flex-wrap gap-2">
           {["", ...ORDER_STATUSES].map((s) => (
-            <button key={s || "all"} onClick={() => (setStatus(s), setPage(0))} className={`border px-3 py-1.5 text-[0.58rem] uppercase tracking-[0.22em] ${status === s ? "border-gold-light text-gold-light" : "border-ivory/15 text-ivory/55 hover:text-ivory"}`}>
+            <button key={s || "all"} onClick={() => (setStatus(s), setPage(0))} className={`border px-3 py-1.5 text-[0.6rem] uppercase tracking-[0.22em] ${status === s ? "border-gold-light text-gold-light" : "border-ivory/15 text-ivory/55 hover:text-ivory"}`}>
               {s ? STATUS_LABEL[s as OrderStatus] : "All"}
             </button>
           ))}
@@ -371,7 +371,7 @@ function OrderPanel({ number, onClose, onChanged }: { number: string; onClose: (
                         <span className="block truncate text-[0.75rem] text-ivory/45">{m.to}</span>
                         {m.state === "failed" && m.lastError && <span className="block text-[0.72rem] text-rose-300/80">{m.lastError}</span>}
                       </span>
-                      <span className={`shrink-0 text-[0.58rem] uppercase tracking-[0.2em] ${m.state === "sent" ? "text-emerald-200" : m.state === "failed" ? "text-rose-300" : "text-gold-light"}`}>
+                      <span className={`shrink-0 text-[0.6rem] uppercase tracking-[0.2em] ${m.state === "sent" ? "text-emerald-200" : m.state === "failed" ? "text-rose-300" : "text-gold-light"}`}>
                         {m.state === "sent" ? "Sent" : m.state === "failed" ? `Not sent · ${m.attempts}/5` : "Sending…"}
                       </span>
                     </li>

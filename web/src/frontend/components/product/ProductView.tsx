@@ -256,7 +256,7 @@ export default function ProductView({ product: p }: { product: Product }) {
                 ["Cash on", "delivery"],
                 ["Gift wrapped", "on request"],
               ].map(([a, b], i) => (
-                <p key={a} className={`py-4 text-[0.58rem] uppercase leading-relaxed tracking-[0.22em] text-ivory/60 ${i > 0 ? "border-l border-ivory/10" : ""}`}>
+                <p key={a} className={`py-4 text-[0.6rem] uppercase leading-relaxed tracking-[0.22em] text-ivory/60 ${i > 0 ? "border-l border-ivory/10" : ""}`}>
                   <span className="block text-ivory/85">{a}</span>
                   {b}
                 </p>

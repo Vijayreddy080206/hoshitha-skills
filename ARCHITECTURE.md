@@ -167,13 +167,13 @@ The embedded database can be opened by one program at a time, so stop the site f
 
 ## Typography
 
-Chosen from the type books and the luxury-fashion practice (Bringhurst's *Elements of Typographic Style*, Butterick's *Practical Typography*):
+Chosen from Butterick's [*Practical Typography*](https://practicaltypography.com/summary-of-key-rules.html) (text sizes), the fonts' own pages, and design articles on luxury-fashion type:
 
 | Role | Face | Why |
 |---|---|---|
-| Headlines | **Bodoni Moda** (optical sizes) | The Didone of fashion; Bodoni was printer to the royal court of Parma. Its hairlines vanish when small, so it is used large only, with optical sizing on. |
+| Headlines | **Bodoni Moda** (optical sizes) | The Didone of fashion; Bodoni ran the Duke of Parma's court press. Its hairlines vanish when small, so it is used large only, with optical sizing on. |
 | Reading text (descriptions, the story, quotes) | **EB Garamond** | A Garamond drawn for text on screens. Cormorant, used before, is a display face whose thin strokes fade at reading sizes. |
-| Labels, buttons, small print | **Jost** | Geometric, in the Futura line the great fashion houses use; clear in small spaced capitals. Nothing on the site is set smaller than 0.6 rem. |
+| Labels, buttons, small print | **Jost** | Geometric, in the Futura line the great fashion houses use; clear in small spaced capitals. No label is set smaller than 0.6 rem (9.6 px). |
 | Tamil, Telugu, Kannada, Malayalam, Hindi | **Anek** (Ek Type, Mumbai) | One family drawn to match across Indian scripts. In those languages wide letter-spacing relaxes and lines open up, so the marks above and below letters stay clear. |
 
 ## How it holds up under traffic

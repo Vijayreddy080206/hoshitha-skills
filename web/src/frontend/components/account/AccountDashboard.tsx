@@ -414,7 +414,7 @@ function PhoneCard({ phone, onChange }: { phone: string | null; onChange: () => 
       {phone && !open ? (
         <div className="mt-4 flex flex-wrap items-baseline gap-4">
           <p className="font-serif text-2xl text-ivory">{formatIndianMobile(phone)}</p>
-          <span className="text-[0.58rem] uppercase tracking-[0.25em] text-gold-light/80">✓ Verified</span>
+          <span className="text-[0.6rem] uppercase tracking-[0.25em] text-gold-light/80">✓ Verified</span>
           <button onClick={() => setOpen(true)} className="hb-link text-[0.62rem] uppercase tracking-[0.25em] text-ivory/60">
             Change
           </button>

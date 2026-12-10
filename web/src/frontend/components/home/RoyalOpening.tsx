@@ -644,7 +644,7 @@ export default function RoyalOpening() {
       </div>
 
       <div ref={hint} className="absolute inset-x-0 bottom-5 flex flex-col items-center gap-2.5 opacity-0 md:bottom-6" aria-hidden>
-        <span className="text-[0.58rem] uppercase tracking-[0.5em] text-ivory/60">{t("opening.scroll")}</span>
+        <span className="text-[0.6rem] uppercase tracking-[0.5em] text-ivory/60">{t("opening.scroll")}</span>
         <span className="relative block h-7 w-px overflow-hidden bg-ivory/15">
           <span className="absolute inset-x-0 top-0 h-1/2 bg-gold-light [animation:hb-hint_2.2s_ease-in-out_infinite]" />
         </span>

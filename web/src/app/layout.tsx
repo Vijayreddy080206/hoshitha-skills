@@ -8,7 +8,7 @@ import { OPENING_GATE_SCRIPT } from "@/shared/opening";
 
 /*
  * The type of the house (see "Typography" in ARCHITECTURE.md for the reasons):
- *  - Bodoni Moda — the display face. Bodoni was printer to the royal court of Parma; this
+ *  - Bodoni Moda — the display face. Bodoni ran the Duke of Parma's court press; this
  *    digital cut has an optical-size axis, so its hairlines thicken at smaller sizes.
  *    Headlines only, never reading text.
  *  - EB Garamond — the reading serif (descriptions, the story, quotes): a Garamond drawn for

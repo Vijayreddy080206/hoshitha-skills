@@ -137,7 +137,7 @@ export default function BagDrawer() {
           >
             Checkout
           </Link>
-          <p className="text-center text-[0.58rem] uppercase tracking-[0.3em] text-ink/40">Cash on delivery · no minimum</p>
+          <p className="text-center text-[0.6rem] uppercase tracking-[0.3em] text-ink/40">Cash on delivery · no minimum</p>
         </div>
       </aside>
     </div>

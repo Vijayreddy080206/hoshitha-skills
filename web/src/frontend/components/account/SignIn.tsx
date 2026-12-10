@@ -323,7 +323,7 @@ function EmailFlow({ tone, onDone }: { tone: Tone; onDone: () => void }) {
             maxLength={128}
             hint={mode === "create" ? "At least 8 characters. A short sentence is easy to remember and hard to guess." : undefined}
           />
-          <button type="button" onClick={() => setShow((s) => !s)} className={`absolute right-0 top-0 text-[0.58rem] uppercase tracking-[0.25em] ${dark ? "text-ivory/50 hover:text-ivory" : "text-ink/50 hover:text-ink"}`} aria-label={show ? "Hide password" : "Show password"}>
+          <button type="button" onClick={() => setShow((s) => !s)} className={`absolute right-0 top-0 text-[0.6rem] uppercase tracking-[0.25em] ${dark ? "text-ivory/50 hover:text-ivory" : "text-ink/50 hover:text-ink"}`} aria-label={show ? "Hide password" : "Show password"}>
             {show ? "Hide" : "Show"}
           </button>
         </div>
